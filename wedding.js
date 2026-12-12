@@ -16,7 +16,7 @@ document.addEventListener('click', event => {
 document.addEventListener('keydown', event => {
   if (event.key === 'Escape' && nav.classList.contains('open')) {
     setMenu(false);
-    menu.focus();
+    menu.focus({ preventScroll: true });
   }
 });
 document.addEventListener('focusin', event => {

@@ -31,12 +31,19 @@
     const button = document.querySelector('.theme-toggle');
     apply(root.dataset.theme);
     button.hidden = false;
-    button.addEventListener('click', () => {
+    function toggle() {
       apply(root.dataset.theme === 'dark' ? 'light' : 'dark');
       try {
         localStorage.setItem(key, root.dataset.theme);
       } catch {
         // Keep this page's selection for the rest of the visit.
+      }
+    }
+    button.addEventListener('click', () => {
+      if (document.startViewTransition && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+        document.startViewTransition(toggle);
+      } else {
+        toggle();
       }
     });
   });
