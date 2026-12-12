@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="edge" x1=".2" x2=".65" y2="1">
+      <stop stop-color="#a64b4d"/><stop offset=".22" stop-color="#76212e"/>
+      <stop offset=".6" stop-color="#661829"/><stop offset="1" stop-color="#3b0b14"/>
+    </linearGradient>
+    <radialGradient id="wax" cx=".48" cy=".55" r=".58">
+      <stop offset=".63" stop-color="#671428"/><stop offset=".75" stop-color="#4b0719"/>
+      <stop offset=".84" stop-color="#872335"/><stop offset=".94" stop-color="#a14248"/><stop offset="1" stop-color="#7e232f"/>
+    </radialGradient>
+    <linearGradient id="rim" x1=".25" x2=".6" y2="1">
+      <stop stop-color="#410815"/><stop offset=".48" stop-color="#771a29"/><stop offset="1" stop-color="#ba615a"/>
+    </linearGradient>
+    <radialGradient id="face" cx=".35" cy=".28" r=".75">
+      <stop stop-color="#9a3540"/><stop offset=".65" stop-color="#78192c"/><stop offset="1" stop-color="#621525"/>
+    </radialGradient>
+    <path id="outline" d="M7 43Q10 23 29 14C43 7 42 2 61 3S92 9 102 21Q110 34 111 40C114 47 119 49 117 64S113 85 101 95Q92 99 84 108C75 117 56 117 44 113S27 112 19 100C9 86 6 87 6 76Q0 58 7 43Z"/>
+  </defs>
+  <use href="#outline" fill="url(#edge)" transform="translate(0 2)"/>
+  <use href="#outline" fill="url(#wax)" stroke="url(#edge)" stroke-width="2"/>
+  <circle cx="60" cy="60" r="48" fill="url(#face)" stroke="url(#rim)" stroke-width="3.5"/>
+  <g fill="none" stroke="#f6bd95" stroke-linecap="round" opacity=".42">
+    <path d="M13 32Q19 19 36 13M51 6Q57 4 63 6M5 61Q5 53 8 49M110 80L107 85" stroke-width="1.8"/>
+    <path d="M18 82Q30 104 54 107M105 72Q109 61 106 50"/>
+  </g>
+</svg>

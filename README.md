@@ -1,10 +1,11 @@
-# Kevin & Treesa — Wedding Website
+# Kevin & Treesa
 
-A single-page wedding website for the Holy Matrimony of Kevin Jose & Dr. Treesa Syril,
-16 January 2027 — styled as an aged, old-world broadsheet.
+Wedding invitation for 16 January 2027 in Kerala. Open `index.html` directly or serve this directory as a static site. No build step or external font requests are needed.
 
-- `index.html` — the entire site (HTML, CSS, JS inline)
-- `assets/` — web-optimized photographs
-- `photos/` — original full-resolution photographs
-
-No build step; open `index.html` or serve the folder statically.
+- `index.html` contains the invitation, venues, story and celebrations.
+- `guide.html` and `guide.js` display travel tips and recommendations.
+- `guest-content.js` holds both album URLs and the guide lists. Blank album URLs show a coming-soon message. Empty recommendation groups stay hidden. All fields in this file are public, so control photo access through the album provider.
+- `style.css` is shared by both pages. `wedding.js` controls navigation, QR enlargement, the countdown and the bells.
+- `theme.js` starts both pages in day mode by default and remembers a guest’s day or night selection in their browser.
+- `kevin-and-treesa.ics` is the calendar download. Keep its times and map links in sync with the invitation. Calendar times use UTC.
+- `assets/` contains the web photographs, monogram, location codes, illustrations, fonts and their licenses. `photos/` holds the original photographs.

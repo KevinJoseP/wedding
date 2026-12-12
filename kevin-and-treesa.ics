@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KT//Wedding//EN
+BEGIN:VEVENT
+UID:kevin-treesa-20270116@wedding
+DTSTAMP:20261212T000000Z
+DTSTART:20270116T103000Z
+DTEND:20270116T153000Z
+SUMMARY:Wedding of Kevin & Treesa
+LOCATION:St. George’s Syro-Malabar Church\, Puthenpally\, Varappuzha
+DESCRIPTION:Please be seated by 3:30 PM IST for the 4 PM ceremony.\n
+ Church: https://maps.app.goo.gl/aoeeeVorvAmQdFc76\n
+ Reception at 6 PM IST at Trinita Casa Events & Banquet\, Edappally\,
+  Ernakulam.\nReception: https://maps.app.goo.gl/LRmk7H15y5sMyWd57
+END:VEVENT
+END:VCALENDAR
