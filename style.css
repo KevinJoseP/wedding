@@ -54,7 +54,7 @@
   --serif: Cormorant, Georgia, serif;
   --flourish: url("assets/flourish.svg") center / contain no-repeat;
   --header: 52px;
-  --ease-out: cubic-bezier(.22, .68, .25, 1);
+  --ease-out: cubic-bezier(.28, .44, .32, 1);
   scroll-behavior: smooth;
 }
 /* Allow for the sticky header without scrolling when its own controls get focus. */
@@ -186,7 +186,7 @@ h3 { font-size: clamp(32px, 3.4vw, 46px); letter-spacing: -.03em; }
   height: 1px;
   background: var(--gold);
   transform: scaleX(0);
-  transition: transform .32s var(--ease-out);
+  transition: transform .4s var(--ease-out);
 }
 nav a:is([aria-current], :focus-visible, :active)::after { transform: scaleX(1); }
 @media (hover: hover) {
@@ -326,8 +326,8 @@ nav a:is([aria-current], :focus-visible, :active)::after { transform: scaleX(1);
   margin: auto;
   color: var(--accent);
 }
-.details-arrow svg { width: 26px; stroke-width: 1.6; transition: transform .2s; }
-.details-arrow:is(:hover, :focus-visible) svg { transform: translateY(4px); }
+.details-arrow svg { width: 26px; stroke-width: 1.6; transition: transform .28s var(--ease-out); }
+.details-arrow:is(:hover, :focus-visible) svg { transform: translateY(3px); }
 @media (min-width: 761px) {
   .names h1 span::before, .names h1 span::after {
     content: "";
@@ -367,7 +367,7 @@ nav a:is([aria-current], :focus-visible, :active)::after { transform: scaleX(1);
     visibility: hidden;
     opacity: 0;
     pointer-events: none;
-    transition: opacity .18s ease, visibility 0s .18s;
+    transition: opacity .22s ease, visibility 0s .22s;
     position: absolute;
     top: 100%;
     max-height: calc(100svh - var(--header));
@@ -383,7 +383,7 @@ nav a:is([aria-current], :focus-visible, :active)::after { transform: scaleX(1);
     visibility: visible;
     opacity: 1;
     pointer-events: auto;
-    transition: opacity .24s ease;
+    transition: opacity .3s var(--ease-out);
   }
   .bar nav a { display: flex; gap: 14px; font-size: 21px; min-height: 54px; font-family: var(--serif); font-weight: 550; }
   .bar nav a::after { inset: 50% 0 auto auto; width: 32px; transform-origin: right; }
@@ -615,7 +615,7 @@ section.travel::after { left: auto; right: -9%; top: -15%; transform: rotate(160
   object-position: center 70%;
   border-radius: 50%;
   filter: grayscale(1);
-  transition: filter .7s ease;
+  transition: filter .85s ease-in-out;
 }
 .cameo:focus-visible { outline: 2px solid var(--ivory); outline-offset: 9px; }
 .cameo:focus-visible img, .cameo[aria-pressed="true"] img { filter: grayscale(0); }
@@ -770,9 +770,9 @@ section.travel::after { left: auto; right: -9%; top: -15%; transform: rotate(160
   .names .eyebrow { font-size: 10px; }
 }
 
-/* A short entrance, then the invitation stays still. */
+/* A gentle entrance, then the invitation stays still. */
 @keyframes settle {
-  from { opacity: .18; translate: 0 12px; }
+  from { opacity: .22; translate: 0 8px; }
   to { opacity: 1; translate: 0 0; }
 }
 @keyframes flourish {
@@ -781,26 +781,26 @@ section.travel::after { left: auto; right: -9%; top: -15%; transform: rotate(160
 }
 @media (prefers-reduced-motion: no-preference) {
   .names, .portrait, .hero-details, .guide .travel > * {
-    animation: settle .8s var(--ease-out) backwards;
+    animation: settle 1s var(--ease-out) backwards;
   }
-  .portrait, .guide .intro { animation-delay: .09s; }
-  .hero-details, .guide .signature { animation-delay: .17s; }
-  .arriving { animation: settle .62s var(--ease-out) backwards; }
+  .portrait, .guide .intro { animation-delay: .1s; }
+  .hero-details, .guide .signature { animation-delay: .2s; }
+  .arriving { animation: settle .8s var(--ease-out) backwards; }
   h2.arriving::after, .guide .travel h1::after {
-    animation: flourish .68s var(--ease-out) .12s backwards;
+    animation: flourish .88s var(--ease-out) .14s backwards;
   }
   @media (min-width: 761px) {
     .venues article + article.arriving { animation-delay: .08s; }
   }
   @media (max-width: 860px) {
-    .bar nav.open a { animation: settle .3s var(--ease-out) backwards; }
-    .bar nav.open a:nth-child(2) { animation-delay: .035s; }
-    .bar nav.open a:nth-child(3) { animation-delay: .07s; }
-    .bar nav.open a:nth-child(4) { animation-delay: .105s; }
+    .bar nav.open a { animation: settle .38s var(--ease-out) backwards; }
+    .bar nav.open a:nth-child(2) { animation-delay: .04s; }
+    .bar nav.open a:nth-child(3) { animation-delay: .08s; }
+    .bar nav.open a:nth-child(4) { animation-delay: .12s; }
   }
 
   .bar nav svg, .return svg, .travel .button svg, .wedding-event svg {
-    transition: translate .28s var(--ease-out);
+    transition: translate .34s var(--ease-out);
   }
   @media (hover: hover) {
     .bar nav a:hover svg { translate: 0 -2px; }
@@ -815,35 +815,35 @@ section.travel::after { left: auto; right: -9%; top: -15%; transform: rotate(160
     transition-duration: .09s;
   }
 
-  summary::after { transition: background-size .26s var(--ease-out); }
+  summary::after { transition: background-size .32s var(--ease-out); }
   @supports (interpolate-size: allow-keywords) and selector(details::details-content) {
     details::details-content {
       interpolate-size: allow-keywords;
       overflow: clip;
       block-size: 0;
       opacity: 0;
-      transition: block-size .32s var(--ease-out), opacity .22s ease, content-visibility .32s allow-discrete;
+      transition: block-size .4s var(--ease-out), opacity .3s ease, content-visibility .4s allow-discrete;
     }
     details[open]::details-content { block-size: auto; opacity: 1; }
   }
   @supports not (interpolate-size: allow-keywords) {
-    details[open] > :not(summary) { animation: settle .3s var(--ease-out); }
+    details[open] > :not(summary) { animation: settle .38s var(--ease-out); }
   }
 
   dialog, dialog::backdrop {
     opacity: 0;
-    transition: opacity .2s, translate .24s var(--ease-out), display .24s allow-discrete, overlay .24s allow-discrete;
+    transition: opacity .28s ease, translate .32s var(--ease-out), display .32s allow-discrete, overlay .32s allow-discrete;
   }
-  dialog { translate: 0 8px; }
+  dialog { translate: 0 5px; }
   dialog[open], dialog[open]::backdrop { opacity: 1; }
   dialog[open] { translate: 0 0; }
   @starting-style {
     dialog[open], dialog[open]::backdrop { opacity: 0; }
-    dialog[open] { translate: 0 8px; }
+    dialog[open] { translate: 0 5px; }
   }
 
   ::view-transition-old(root), ::view-transition-new(root) {
-    animation-duration: .32s;
+    animation-duration: .4s;
     animation-timing-function: ease-in-out;
   }
 }
