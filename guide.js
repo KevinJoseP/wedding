@@ -7,33 +7,91 @@ function el(tag, cls, text){
   if (text != null) n.textContent = text;
   return n;
 }
-function place(item) {
-  const details = el('details', 'place');
-  const summary = el('summary');
-  summary.append(el('span', null, item.name), el('span', 'area', item.area));
-  details.append(summary);
-  if (item.about) details.append(el('p', null, item.about));
-  if (item.order?.length) {
-    const order = el('p', 'tip');
-    order.append(el('strong', null, 'Our picks '), item.order.join(' · '));
-    details.append(order);
-  }
-  if (item.tip) {
-    details.append(el('p', 'tip', item.tip));
-  }
-  const go = el('a', 'go');
-  const destination = item.map || [item.name, item.area, 'Kerala'].filter(Boolean).join(', ');
-  go.href = destination.startsWith('https://') ? destination
-    : 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(destination);
-  go.target = '_blank';
-  go.rel = 'noopener';
-  go.innerHTML = PIN;
-  go.append('Get directions');
-  go.setAttribute('aria-label', 'Get directions to ' + item.name);
-  details.append(go);
-  return details;
+function externalLink(label, url) {
+  const link = el('a', null, label);
+  link.href = url;
+  link.target = '_blank';
+  link.rel = 'noopener';
+  return link;
 }
 
+const viewer = document.querySelector('#guide-photo');
+viewer.addEventListener('click', event => {
+  if (event.target !== viewer) return;
+  const rect = viewer.getBoundingClientRect();
+  if (event.clientX < rect.left || event.clientX > rect.right ||
+      event.clientY < rect.top || event.clientY > rect.bottom) viewer.close();
+});
+
+function postcard(item, photo) {
+  const button = el('button', 'postcard');
+  button.type = 'button';
+  button.setAttribute('aria-label', 'View photo for ' + item.name);
+  button.setAttribute('aria-haspopup', 'dialog');
+  const thumb = el('img');
+  thumb.alt = '';
+  thumb.loading = 'lazy';
+  thumb.width = 288;
+  thumb.height = 216;
+  thumb.src = 'assets/guide/' + item.photo + '-small.webp';
+  button.append(thumb);
+
+  button.addEventListener('click', () => {
+    viewer.querySelector('h2').textContent = item.name;
+    const image = viewer.querySelector('img');
+    image.alt = photo.alt;
+    image.src = 'assets/guide/' + item.photo + '.webp';
+    const author = externalLink(photo.author, photo.source);
+    author.title = photo.title;
+    viewer.querySelector('figcaption').replaceChildren(
+      item.order ? 'Illustrative food photo by ' : 'Photo by ',
+      author, ' · ', externalLink(photo.license, photo.licenseUrl)
+    );
+    viewer.showModal();
+  });
+  return button;
+}
+
+function directions(item) {
+  const destination = item.map || [item.name, item.area, 'Kerala'].filter(Boolean).join(', ');
+  const params = new URLSearchParams({ api: '1', destination });
+  if (item.placeId) params.set('destination_place_id', item.placeId);
+  const url = destination.startsWith('https://') ? destination
+    : 'https://www.google.com/maps/dir/?' + params;
+  const link = externalLink(item.mapLabel || 'Get directions', url);
+  link.className = 'go';
+  link.insertAdjacentHTML('afterbegin', PIN);
+  link.setAttribute('aria-label', (item.mapLabel || 'Get directions to ' + item.name) + ' on Google Maps');
+  return link;
+}
+
+function place(item) {
+  const row = el('article', 'place');
+  const photo = typeof guidePhotos !== 'undefined' && guidePhotos[item.photo];
+  if (photo) row.append(postcard(item, photo));
+  const details = el('details');
+  const summary = el('summary');
+  const label = el('span', 'place-name', item.name);
+  label.append(el('span', 'area', item.area));
+  summary.append(label, el('span', 'occasion', item.when || item.kind));
+  const notes = el('div', 'place-notes');
+  if (item.about) notes.append(el('p', null, item.about));
+  if (item.order?.length) {
+    const order = el('p');
+    order.append(el('strong', null, 'Try '), item.order.join(' · '));
+    notes.append(order);
+  }
+  if (item.tip) notes.append(el('p', null, item.tip));
+  if (item.travel) {
+    const travel = el('p');
+    travel.append(el('strong', null, 'Getting there '), item.travel);
+    notes.append(travel);
+  }
+  notes.append(directions(item));
+  details.append(summary, notes);
+  row.append(details);
+  return row;
+}
 
 // Keep empty categories and their navigation links out of the guide.
 function showSection(section) {
@@ -41,8 +99,13 @@ function showSection(section) {
   document.querySelector('.jump a[href="#' + section.id + '"]').hidden = false;
 }
 
-for (const name of ['restaurants', 'cafes', 'sights', 'hangouts', 'daytrips']) {
-  const places = guestContent[name];
+const groups = {
+  food: [...guestContent.cafes, ...guestContent.restaurants],
+  sights: guestContent.sights,
+  hangouts: guestContent.hangouts,
+  daytrips: guestContent.daytrips
+};
+for (const [name, places] of Object.entries(groups)) {
   if (!places.length) continue;
   const list = document.querySelector('#list-' + name);
   list.append(...places.map(place));
@@ -58,5 +121,4 @@ if (guestContent.dishes.length) showSection(dishes.closest('section'));
 
 if (document.querySelector('main section:not([hidden]):not(#know)')) {
   document.querySelector('.jump').hidden = false;
-  document.querySelector('.intro').textContent = 'If you have some time before or after the wedding, here are a few of our favourites in Kerala and some tips for your stay.';
 }

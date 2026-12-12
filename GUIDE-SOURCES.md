@@ -1,0 +1,42 @@
+# Kerala guide notes
+
+Checked 13 December 2026 for the January wedding. Visit times are suggestions. The directions open Google Maps from the guest’s own starting point. A neighbourhood or outing links to a useful first stop.
+
+## Wedding and sightseeing
+
+The wedding is at [St. George’s Syro-Malabar Church, Puthenpally, Varappuzha](https://maps.app.goo.gl/aoeeeVorvAmQdFc76). The invitation, calendar and church QR code use this link. Edappally Church and Varapuzha Basilica are separate sightseeing destinations.
+
+## Where to eat
+
+| Stop | Menu and branch references |
+| --- | --- |
+| Happy Cup, Panampilly Nagar | [Provoke Lifestyle’s picks](https://provokelifestyle.in/on-cloud-nine/), [Main Avenue café](https://skip.menu/at/1091-happy-cup-cafe) |
+| Caravan Ice Creams, Broadway | [Sundaes](https://www.caravanicecreams.com/), [Broadway address](https://www.caravanicecreams.com/location), [branch menu](https://www.zomato.com/kochi/caravan-marine-drive/order) |
+| T&T, Kathrikadavu | [T&T’s grills and Kaloor branch pin](https://tandthospitalityllp.com/) |
+| Arippa, MG Road | [MG Road menu](https://www.zomato.com/kochi/arippa-restaurant-mg-road/order), [Pallimukku branch](https://wanderlog.com/place/details/1725970/arippa) |
+| Mehrab Mandi, Padivattom | [Restaurant menu and MKS Square location](https://mehrabmandi.com/) |
+| Dhe Puttu, Edappally | [Official menu](https://dheputtu.com/menu), [Kochi location](https://dheputtu.com/outlets/kochi) |
+| Ponjikkara Cozinha, Shenoys | [Kerala Food Trails](https://keralafoodtrails.com/directory/ponjikkara-cozinha-kochi/), [Chittoor Road branch](https://wanderlog.com/place/details/9666012/ponjikkara-cozinha) |
+| Pai Brothers, MG Road | [Dosa menu](https://www.zomato.com/kochi/pai-brothers-fast-food-mg-road/order), [Pai Brothers Lane](https://www.district.in/dining/kochi/pai-brothers-fast-food-mg-road) |
+
+## Places and starting points
+
+| Outing | References |
+| --- | --- |
+| Fort Kochi | [Kerala Tourism on the fishing nets at Vasco da Gama Square](https://www.keralatourism.org/kochi/chinese-fishing-nets-kochi) |
+| Edappally Church | [Ernakulam district’s guide](https://ernakulam.nic.in/en/tourist-place/edapally-st-george-forane-church/), [station access](https://yometro.com/edapally-metro-station-180009) |
+| Panampilly Nagar | [Evening walks and cafés](https://mykochi.online/areas/vyttila-panampilly-nagar), [Central Park](https://wanderlog.com/place/details/4443846/panampilly-nagar-central-park) |
+| LuLu Mall | [Mall services](https://www.kochi.lulumall.in/services-3/), [Edappally skywalk and activities](https://irisholidays.com/kochi/lulu-mall-kochi) |
+| Marine Drive | [Kerala Tourism’s guide to the promenade and bridges](https://www.keralatourism.org/destination/marine-drive-kochi/546/) |
+| Queen’s Walkway | [Location](https://wanderlog.com/place/details/14287685/queens-way-kochi), [renovation plans reported in October](https://www.newindianexpress.com/cities/kochi/2026/Oct/15/kochi-set-for-queens-walkway-20-new-year-gift-2). Check access before visiting. |
+| Varapuzha Basilica | [Archdiocese of Verapoly on the riverside basilica and services](https://verapoly.in/mount-carmel-st-josephs-basilica-varapuzha/), [Kerala Tourism](https://www.keralatourism.org/kerala-stories/108/) |
+| Kadamakudy | [Wetlands and birds](https://kadamakkudy.org/birdwatching/), [route via Varapuzha](https://kadamakkudy.org/how-to-reach-kadamakudy/) |
+| Valappu Beach | [Vypin Island beach access](https://catsofkochi.com/places/valappu-beach/), [Falcon Beach Road](https://www.waze.com/live-map/directions/in/kl/kochi/valappu-beach?to=place.ChIJV2AHrswTCDsRydGu_CBi7qw) |
+| Container Road | [Kochikkayal viewpoint](https://wanderlog.com/place/details/4642056/kochikkayal-container-road-view-point). Suggested as a sunset drive. |
+| Alleppey | [Train and boat connections at Punnamada](https://www.myalleppey.com/shikara-ride-from-kochi), [boarding locations](https://www.shikkara.com/contact/) |
+
+For current transport times use [Kochi Metro](https://kochimetro.org/) and [Kochi Water Metro](https://watermetro.co.in/). [Route overview](https://metrotrip.in/kochi/water-metro/) covers High Court to Fort Kochi and Vypin.
+
+## Photography
+
+The photo viewer links the photographer’s name to the original image and displays the licence. [Photo credits](guide-photos.js) lists titles, photographers, source links and licences for all 19 images. The food photos illustrate the dishes and drinks. The sightseeing photos show the destinations. Files are resized and converted to WebP, with separate cropped thumbnails. Each image and its thumbnail retain the licence listed for that image.

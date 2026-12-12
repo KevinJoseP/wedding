@@ -4,13 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Our Little Guide to Kerala — Kevin &amp; Treesa</title>
-<meta name="description" content="Travel tips for guests joining Kevin and Treesa in Kerala.">
+<meta name="description" content="Kevin and Treesa’s picks for places to eat and visit in Kochi and Alleppey, with dishes to try, when to go and Google Maps directions.">
 <link rel="icon" type="image/png" href="assets/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta name="theme-color" content="#f9f1df">
 <script src="theme.js"></script>
 <link rel="stylesheet" href="style.css">
 <script src="guest-content.js" defer></script>
+<script src="guide-photos.js" defer></script>
 <script src="guide.js" defer></script>
 <script src="motion.js" defer></script>
 </head>
@@ -31,7 +32,7 @@
     <div class="travel section">
       <p class="eyebrow ruled">For our guests</p>
       <h1>Our Little Guide to Kerala</h1>
-      <p class="intro">We’re gathering our favourite cafés, restaurants and places to visit around Kochi. In the meantime, here are a few tips for your trip.</p>
+      <p class="intro">A morning on the backwaters, a dosa on MG Road, an evening by the sea. Here are a few places we’d love you to visit while you’re here.</p>
       <p class="signature">Treesa &amp; Kevin</p>
     </div>
     <nav class="jump" aria-label="Guide sections" hidden>
@@ -43,17 +44,17 @@
     <section id="food" class="section" hidden>
       <div class="wrap">
         <h2>Where to Eat</h2>
-        <p>Tap a name for our recommendations and directions.</p>
-        <div id="list-restaurants" hidden><h3>Restaurants</h3></div>
-        <div id="list-cafes" hidden><h3>Cafés</h3></div>
+        <p>Tap a name for dishes and directions, or a photo for a closer look.</p>
+        <div id="list-food"></div>
       </div>
     </section>
     <section id="spots" class="section" hidden>
       <div class="wrap">
         <h2>Our Favourite Places</h2>
-        <div id="list-sights" hidden><h3>Heritage &amp; sights</h3></div>
-        <div id="list-hangouts" hidden><h3>Hangouts</h3></div>
-        <div id="list-daytrips" hidden><h3>Day trips</h3></div>
+        <p class="church-note">Edappally Church and Varapuzha Basilica are sightseeing stops. Our wedding is at <a href="index.html#venues">St. George’s Church, Puthenpally, Varappuzha</a>.</p>
+        <div id="list-sights" hidden><h3>City walks &amp; landmarks</h3></div>
+        <div id="list-hangouts" hidden><h3>Along the water</h3></div>
+        <div id="list-daytrips" hidden><h3>A day away</h3></div>
       </div>
     </section>
     <section id="dishes" class="section" hidden>
@@ -68,11 +69,11 @@
         <h2>Good to Know</h2>
         <dl>
           <dt>Wedding venues</dt>
-          <dd><a class="go" href="index.html#venues">Ceremony and reception directions →</a></dd>
+          <dd><a class="go" href="index.html#venues">St. George’s, Puthenpally, Varappuzha &amp; the reception at Trinita Casa →</a></dd>
           <dt>Nearest airport</dt>
           <dd>Cochin International Airport (COK), at Nedumbassery, north of the city.</dd>
           <dt>Getting around</dt>
-          <dd>App cabs such as Uber and Ola work across Kochi, and auto-rickshaws are everywhere for short hops. The Kochi Metro runs through the city, and the Water Metro boats are the pleasantest way across to Fort Kochi.</dd>
+          <dd>For short trips, try an auto-rickshaw or Uber. Check the <a href="https://kochimetro.org/" target="_blank" rel="noopener">Kochi Metro</a> for city stops and the <a href="https://watermetro.co.in/" target="_blank" rel="noopener">Water Metro</a> for sailings to Fort Kochi and Vypin.</dd>
           <dt>January weather</dt>
           <dd>Warm and mostly dry — light cottons by day, and it stays pleasant in the evening.</dd>
           <dt>Need help?</dt>
@@ -86,5 +87,13 @@
     <p class="signature">Kevin &amp; Treesa</p>
     <p class="eyebrow">16 January 2027</p>
   </footer>
+  <dialog id="guide-photo" aria-labelledby="photo-title" closedby="any">
+    <form method="dialog"><button aria-label="Close photo">×</button></form>
+    <h2 id="photo-title"></h2>
+    <figure>
+      <img alt="">
+      <figcaption></figcaption>
+    </figure>
+  </dialog>
 </body>
 </html>

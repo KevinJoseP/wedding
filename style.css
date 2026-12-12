@@ -458,14 +458,14 @@ nav a:is([aria-current], :focus-visible, :active)::after { transform: scaleX(1);
 /* Keep cameras from picking up the other venue behind the enlarged code. */
 body:has(#qr-preview[open]) .qr { opacity: 0; }
 /* The light modules take on the surrounding paper colour. */
-.qr, dialog img { mix-blend-mode: multiply; }
-.qr img, dialog img {
+.qr, #qr-preview img { mix-blend-mode: multiply; }
+.qr img, #qr-preview img {
   filter: contrast(.72) brightness(1.22);
   image-rendering: pixelated;
 }
 /* Preserve dark modules on a warm light field for camera compatibility. */
-[data-theme="dark"] .qr, [data-theme="dark"] dialog img { mix-blend-mode: normal; }
-[data-theme="dark"] .qr img, [data-theme="dark"] dialog img {
+[data-theme="dark"] .qr, [data-theme="dark"] #qr-preview img { mix-blend-mode: normal; }
+[data-theme="dark"] .qr img, [data-theme="dark"] #qr-preview img {
   filter: contrast(.86) sepia(.55) brightness(.95);
   border-radius: 3px;
 }
@@ -479,7 +479,7 @@ dialog {
 }
 dialog::backdrop { background-color: #19160985; }
 [data-theme="dark"] dialog::backdrop { background-color: #050307c2; }
-dialog img { margin: 18px auto; width: min(70vw, 296px); }
+#qr-preview img { margin: 18px auto; width: min(70vw, 296px); }
 dialog button { position: absolute; right: 7px; top: 5px; font-size: 28px; width: 44px; height: 44px; }
 dialog h3 { font-size: 34px; }
 dialog a { margin-top: 20px; }
@@ -712,21 +712,63 @@ section.travel::after { left: auto; right: -9%; top: -15%; transform: rotate(160
   border-block: 1px solid var(--rule);
 }
 .jump[hidden], .jump a[hidden] { display: none; }
-#know .go { min-height: 0; margin: 0; font-size: inherit; text-decoration: underline; text-underline-offset: 4px; }
+#know .go { min-height: 0; margin: 0; font-size: inherit; }
+#know a, .church-note a, #guide-photo a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+  text-underline-offset: 4px;
+}
 .jump a { display: flex; align-items: center; min-height: 44px; font-size: clamp(15px, 2vw, 17px); }
 .jump a:hover, .jump a:focus-visible { color: var(--rose); }
 .guide .wrap { max-width: 820px; text-align: left; }
 .guide h2 { font-size: clamp(40px, 4.5vw, 60px); }
 .guide h2 + p { color: var(--soft); margin-top: 16px; }
-.guide h3 { margin: 48px 0 0; font-size: 30px; font-weight: 550; border-bottom: 1px solid var(--rule); padding-bottom: 18px; color: var(--accent); }
-.place { border-bottom: 1px solid var(--rule); }
-.place summary { display: grid; grid-template-columns: 1.5fr 1fr 20px; padding: 21px 0; font-size: 18px; font-weight: 500; }
-.place summary::after { width: 16px; }
-.place .area { font-size: 15px; color: var(--soft); font-weight: 400; }
-.place p { color: var(--soft); max-width: 640px; margin-bottom: 12px; }
-.place .tip, .go { color: var(--accent); }
-.tip strong { font-weight: 550; margin-right: 6px; }
-.go { min-height: 46px; margin-bottom: 14px; font-weight: 500; }
+.guide h3 { margin: 42px 0 0; font-size: 30px; font-weight: 550; border-bottom: 1px solid var(--rule); padding-bottom: 14px; color: var(--accent); }
+#list-food { margin-top: 32px; border-top: 1px solid var(--rule); }
+.place {
+  --thumb: 108px;
+  --inset: calc(var(--thumb) + 30px);
+  position: relative;
+  border-bottom: 1px solid var(--rule);
+  scroll-margin-top: var(--header);
+}
+.postcard {
+  position: absolute;
+  top: 21px;
+  left: 4px;
+  width: var(--thumb);
+  aspect-ratio: 4 / 3;
+  outline: 1px solid var(--rule);
+  outline-offset: 3px;
+  cursor: zoom-in;
+}
+.postcard img { width: 100%; height: 100%; object-fit: cover; }
+.postcard:hover, .postcard:focus-visible { outline-color: var(--gold); }
+.postcard:focus-visible { outline-width: 2px; }
+.place summary {
+  display: grid;
+  grid-template-columns: 1fr auto 18px;
+  min-height: calc(.75 * var(--thumb) + 42px);
+  padding-block: 16px;
+  gap: 24px;
+  line-height: 1.24;
+}
+.postcard + details summary, .postcard + details .place-notes { padding-left: var(--inset); }
+.place summary::after { width: 16px; color: var(--accent); }
+.place-name { font-size: 23px; font-weight: 500; }
+.place .area { display: block; margin-top: 5px; font-size: 16px; color: var(--soft); font-weight: 400; }
+.occasion { color: var(--accent); font-size: 17px; font-style: italic; }
+.place-notes { padding-bottom: 15px; font-size: 18px; }
+.place-notes p { color: var(--soft); max-width: 620px; margin-bottom: 12px; text-wrap: pretty; }
+.place-notes strong { font-weight: 550; color: var(--ink); margin-right: 5px; }
+.church-note { text-wrap: pretty; max-width: 650px; }
+.go { min-height: 46px; color: var(--accent); font-weight: 500; }
+#guide-photo { width: min(94vw, 800px); padding: 32px; text-align: center; }
+#guide-photo h2 { font-size: clamp(26px, 4vw, 36px); padding: 0 16px; }
+#guide-photo img { margin: 20px auto 0; max-height: 64svh; object-fit: contain; }
+#guide-photo figcaption { font: 400 15px/1.6 var(--body); text-wrap: balance; }
+#guide-photo figcaption a:last-child { white-space: nowrap; }
 .guide dl { display: grid; grid-template-columns: 1fr 2fr; margin-top: 36px; }
 .guide dt, .guide dd { border-top: 1px solid var(--rule); padding-block: 22px; }
 .guide dt { font-weight: 500; color: var(--accent); padding-right: 16px; }
@@ -736,8 +778,15 @@ section.travel::after { left: auto; right: -9%; top: -15%; transform: rotate(160
 }
 @media (max-width: 760px) {
   .guide .travel { padding-bottom: clamp(120px, 28vw, 205px); }
-  .place summary { grid-template-columns: 1fr 20px; gap: 3px 18px; line-height: 1.4; }
-  .place summary::after { grid-area: 1/2/3/3; }
+  .place { --thumb: clamp(64px, 20vw, 88px); --inset: calc(var(--thumb) + 21px); }
+  .place summary { grid-template-columns: 1fr 16px; gap: 4px 10px; padding-block: 20px; }
+  .place summary::after { grid-area: 1/2/3/3; align-self: center; }
+  .place-name { font-size: 20px; }
+  .place .area { font-size: 15px; margin-top: 3px; }
+  .occasion { font-size: 15px; }
+  .postcard + details .place-notes { padding-left: 0; }
+  #guide-photo { padding: 42px 19px 24px; }
+  #guide-photo img { max-height: 56svh; margin-top: 14px; }
   .guide dl { display: block; }
   .guide dt { padding: 18px 0 6px; }
   .guide dd { border: 0; padding: 0 0 18px; }
@@ -758,6 +807,7 @@ section.travel::after { left: auto; right: -9%; top: -15%; transform: rotate(160
 @media (orientation: landscape) and (max-height: 550px) {
   .site-header { position: relative; }
   :is(main, footer) :is([id], a, button, summary) { scroll-margin-top: 0; }
+  .guide main :is([id], a, button, summary) { scroll-margin-top: var(--header); }
   .hero-inner { grid-template-columns: 1fr 1fr; grid-template-rows: auto auto; gap: 16px; padding: 25px 0 38px; }
   .names h1 { font-size: 7.1vw; }
   .names h1 span { display: inline; }
