@@ -454,18 +454,24 @@ nav a:is([aria-current], :focus-visible, :active)::after { transform: scaleX(1);
 .venue-name { margin-top: 24px; font-weight: 600; font-size: 21px; }
 .note { color: var(--soft); margin: 16px 0 24px; max-width: 320px; text-wrap: pretty; }
 .directions { display: flex; align-items: center; gap: 20px; margin-top: auto; }
-.qr { width: 111px; cursor: zoom-in; }
+/* Give the image a local paper backdrop even while the venue fades in. */
+.qr {
+  width: 111px;
+  cursor: zoom-in;
+  isolation: isolate;
+  background: var(--cream);
+  transition: none; /* Switch the backdrop and blend mode together on theme changes. */
+}
 /* Keep cameras from picking up the other venue behind the enlarged code. */
 body:has(#qr-preview[open]) .qr { opacity: 0; }
-/* The light modules take on the surrounding paper colour. */
-.qr, #qr-preview img { mix-blend-mode: multiply; }
 .qr img, #qr-preview img {
+  mix-blend-mode: multiply;
   filter: contrast(.72) brightness(1.22);
   image-rendering: pixelated;
 }
 /* Preserve dark modules on a warm light field for camera compatibility. */
-[data-theme="dark"] .qr, [data-theme="dark"] #qr-preview img { mix-blend-mode: normal; }
 [data-theme="dark"] .qr img, [data-theme="dark"] #qr-preview img {
+  mix-blend-mode: normal;
   filter: contrast(.86) sepia(.55) brightness(.95);
   border-radius: 3px;
 }
