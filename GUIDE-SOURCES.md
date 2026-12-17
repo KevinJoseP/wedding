@@ -1,6 +1,6 @@
 # Kerala guide notes
 
-Checked 13 December 2026 for the January wedding. Visit times are suggestions. The directions open Google Maps from the guest’s own starting point. A neighbourhood or outing links to a useful first stop.
+Checked 13 December 2026 for the January wedding. Updated the Pai Dosa branch and added Broadway Market and Kochi Water Metro on 17 December. Visit times are suggestions. The directions open Google Maps from the guest’s own starting point. A neighbourhood or outing links to a useful first stop.
 
 ## Wedding and sightseeing
 
@@ -17,13 +17,15 @@ The wedding is at [St. George’s Syro-Malabar Church, Puthenpally, Varappuzha](
 | Mehrab Mandi, Padivattom | [Restaurant menu and MKS Square location](https://mehrabmandi.com/) |
 | Dhe Puttu, Edappally | [Official menu](https://dheputtu.com/menu), [Kochi location](https://dheputtu.com/outlets/kochi) |
 | Ponjikkara Cozinha, Shenoys | [Kerala Food Trails](https://keralafoodtrails.com/directory/ponjikkara-cozinha-kochi/), [Chittoor Road branch](https://wanderlog.com/place/details/9666012/ponjikkara-cozinha) |
-| Pai Brothers, MG Road | [Dosa menu](https://www.zomato.com/kochi/pai-brothers-fast-food-mg-road/order), [Pai Brothers Lane](https://www.district.in/dining/kochi/pai-brothers-fast-food-mg-road) |
+| Pai Dosa, Edappally | [Edappally menu and AS Tower address](https://www.swiggy.com/city/kochi/pai-brothers-36-varieties-of-dosa-nethaji-nagar-edapally-rest60647), [branch pin](https://wanderlog.com/place/details/3680898/pai-dosa) |
 
 ## Places and starting points
 
 | Outing | References |
 | --- | --- |
 | Fort Kochi | [Kerala Tourism on the fishing nets at Vasco da Gama Square](https://www.keralatourism.org/kochi/chinese-fishing-nets-kochi) |
+| Broadway Market | [Kerala Tourism on Broadway](https://www.keralatourism.org/kochi/broadway-shopping-ernakulam.php), [market lanes and spices](https://www.ecokochi.com/things-to-do/broadway-market-ernakulam/), [Broadway pin](https://wanderlog.com/place/details/4889699/broadway) |
+| Kochi Water Metro | [High Court terminal](https://watermetro.co.in/terminal/HighCourt), [official schedule and terminal coordinates](https://watermetro.co.in/boat-schedule), [ride to Fort Kochi](https://suzutravels.com/kochi-water-metro/) |
 | Edappally Church | [Ernakulam district’s guide](https://ernakulam.nic.in/en/tourist-place/edapally-st-george-forane-church/), [station access](https://yometro.com/edapally-metro-station-180009) |
 | Panampilly Nagar | [Evening walks and cafés](https://mykochi.online/areas/vyttila-panampilly-nagar), [Central Park](https://wanderlog.com/place/details/4443846/panampilly-nagar-central-park) |
 | LuLu Mall | [Mall services](https://www.kochi.lulumall.in/services-3/), [Edappally skywalk and activities](https://irisholidays.com/kochi/lulu-mall-kochi) |
@@ -39,4 +41,4 @@ For current transport times use [Kochi Metro](https://kochimetro.org/) and [Koch
 
 ## Photography
 
-The photo viewer links the photographer’s name to the original image and displays the licence. [Photo credits](guide-photos.js) lists titles, photographers, source links and licences for all 19 images. The food photos illustrate the dishes and drinks. The sightseeing photos show the destinations. Files are resized and converted to WebP, with separate cropped thumbnails. Each image and its thumbnail retain the licence listed for that image.
+The photo viewer links the photographer’s name to the original image and displays the licence. [Photo credits](guide-photos.js) lists titles, photographers, source links and licences for all 21 images. The food photos illustrate the dishes and drinks. The sightseeing photos show the destinations. Files are resized and converted to WebP, with separate cropped thumbnails. Each image and its thumbnail retain the licence listed for that image.

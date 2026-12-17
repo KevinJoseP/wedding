@@ -36,12 +36,14 @@ for (const link of albumLinks) {
     link.target = '_blank';
     link.rel = 'noopener';
   } else {
-    const name = link.textContent;
-    if (hasAlbum) link.append(' (soon)');
+    const title = link.getAttribute('aria-label') || link.textContent + ' photos';
+    if (link.closest('.past')) link.append(' · Coming soon');
+    else if (hasAlbum) link.append(' (soon)');
+    link.setAttribute('aria-label', title + ', coming soon');
     link.setAttribute('aria-haspopup', 'dialog');
     link.addEventListener('click', event => {
       event.preventDefault();
-      albumDialog.querySelector('h3').textContent = name + ' photos';
+      albumDialog.querySelector('h3').textContent = title;
       albumDialog.showModal();
     });
   }

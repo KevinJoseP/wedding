@@ -534,17 +534,18 @@ cite { display: block; margin-top: 12px; font-size: 11px; }
 /* Private photo albums */
 .albums { margin-top: 42px; }
 .albums .eyebrow { font-size: 11px; }
-.albums a {
+[data-album] {
   display: inline-flex;
-  padding: 0 12px;
   align-items: center;
   min-height: 46px;
+  font-size: 17px;
   text-decoration: underline;
   text-underline-offset: 5px;
   text-decoration-color: var(--gold);
   color: var(--accent);
 }
-.albums a:hover { color: var(--rose); }
+.albums a { padding: 0 5px; }
+[data-album]:hover { color: var(--rose); }
 #album-note { color: var(--soft); font-size: 14px; }
 #album-title { margin: 16px 0; }
 #album-preview p:last-child { color: var(--soft); text-wrap: pretty; }

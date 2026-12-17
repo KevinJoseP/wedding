@@ -2,7 +2,8 @@
 const guestContent = {
   albums: {
     pennukanal: '',
-    fixation: ''
+    fixation: '',
+    betrothal: ''
   },
 
   // Map destinations use the specific branch or a starting point for a walk.
@@ -65,12 +66,12 @@ const guestContent = {
       placeId: 'ChIJCdU249gNCDsRlAhqdd6_vCg'
     },
     {
-      name: 'Pai Brothers Dosa', area: 'Padma Junction, MG Road', kind: 'Dosas', photo: 'pai-dosa',
-      about: 'Start with a crisp butter masala dosa. For something different, try the egg and onion version dusted with podi, a spiced lentil powder.',
-      order: ['Butter masala dosa', 'Podi egg onion masala dosa'],
-      travel: 'Take the Metro to MG Road and walk to Pai Brothers Lane near Padma Junction.',
-      map: 'Pai Brothers 36 Variety Dosa, Padma Junction, Kochi',
-      placeId: 'ChIJ_U86Ib9yCDsRUHL6xn3UKiE'
+      name: 'Pai Dosa', area: 'AS Tower, Edappally', kind: 'Dosas', photo: 'pai-dosa',
+      about: 'Stop by in the evening for a crisp dosa with ghee and spiced potatoes. If you like a little heat, try the egg dosa with podi, a spiced lentil powder.',
+      order: ['Ghee masala dosa', 'Podi egg dosa'],
+      travel: 'From Edappally Metro, take an auto to AS Tower near Al-Ameen Public School.',
+      map: 'Pai Dosa, Pallikadavu Road, Nethaji Nagar, Edappally, Kochi',
+      placeId: 'ChIJF5rK-MwNCDsRRAFA3o3jzEk'
     }
   ],
   sights: [
@@ -97,6 +98,13 @@ const guestContent = {
       placeId: 'ChIJnxVr2MdyCDsRjVzZGxnzL2I'
     },
     {
+      name: 'Broadway Market', area: 'Ernakulam, near Marine Drive', when: 'Weekday mornings', photo: 'broadway',
+      about: 'Wander through the narrow lanes lined with fabric shops and spice merchants. Pick up a little cardamom or black pepper to take home, then stop at Caravan for ice cream.',
+      travel: 'Take an auto to Menaka Junction or walk over from Marine Drive. Explore the market on foot.',
+      map: 'Broadway, Ernakulam, Kochi, Kerala 682031',
+      placeId: 'ChIJs6vS0VYNCDsRJg4EmAfa69M'
+    },
+    {
       name: 'LuLu Mall', area: 'Edappally Junction', when: 'Weekday mornings', photo: 'lulu',
       about: 'Go before the lunch rush. Pick up Kerala banana chips, tea and spices at the hypermarket, or take the family bowling upstairs.',
       travel: 'Take the Metro to Edappally and follow the covered skywalk straight into the mall.',
@@ -105,6 +113,13 @@ const guestContent = {
     }
   ],
   hangouts: [
+    {
+      name: 'Kochi Water Metro', area: 'High Court to Fort Kochi', when: 'Late afternoon', photo: 'water-metro',
+      about: 'Take a window seat and watch the city slip away as you cross the harbour. Leave time at the other end to walk to the Chinese fishing nets before sunset.',
+      travel: 'Take an auto to the High Court Water Metro terminal on Marine Drive. Check the return sailing before you board.',
+      mapLabel: 'Directions to High Court terminal',
+      map: '9.9839114,76.2730021'
+    },
     {
       name: 'Marine Drive', area: 'Ernakulam waterfront', when: 'Sunset into evening', photo: 'marine-drive',
       about: 'Stroll along the promenade to the Rainbow Bridge and watch the ferries come and go. If you have room for dessert, head to Caravan on Broadway afterwards.',

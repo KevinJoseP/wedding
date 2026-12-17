@@ -1,5 +1,21 @@
 // Source, photographer and licence for each guide image, also shown in the photo viewer.
 const guidePhotos = {
+  "broadway": {
+    "alt": "A sign in English and Malayalam beside the shops on Broadway in Ernakulam",
+    "author": "നിരക്ഷരൻ",
+    "title": "Broadway ernakulam.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Broadway_ernakulam.JPG",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "water-metro": {
+    "alt": "A blue and white Water Metro boat passing the Kochi waterfront",
+    "author": "Pinakpani",
+    "title": "Watercraft of the Kochi Water Metro in Kerala 04.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Watercraft_of_the_Kochi_Water_Metro_in_Kerala_04.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
   "caravan": {
     "alt": "A waffle sundae with ice cream and a drizzle of chocolate",
     "author": "Nouhad Shaikh",
