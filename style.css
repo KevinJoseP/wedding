@@ -524,10 +524,8 @@ html:has(dialog[open]) { overflow: hidden; }
 }
 .split figure img { width: 100%; aspect-ratio: 4/5; object-fit: cover; filter: saturate(.76) sepia(.14); }
 figcaption { margin-top: 15px; color: var(--soft); font: italic 500 20px/1.4 var(--serif); }
-.copy > p:not(.eyebrow), .copy details p { color: var(--soft); margin-top: 18px; }
-.copy details { margin: 30px 0; border-block: 1px solid var(--rule); padding-bottom: 15px; }
-.copy summary, .past summary { font-size: 18px; padding: 15px 0 0; }
-.copy strong { color: var(--ink); font-weight: 500; }
+.copy > p:not(.eyebrow) { color: var(--soft); margin-top: 18px; }
+.copy blockquote { margin-top: 30px; }
 blockquote { font-size: clamp(18px, 1.45vw, 20px); font-style: italic; line-height: 1.45; color: var(--rose); text-wrap: balance; }
 cite { display: block; margin-top: 12px; font-size: 11px; }
 
@@ -567,7 +565,7 @@ details[open] > summary::after { background-size: 100% 1px, 1px 0; }
 .events summary, .wedding-event { padding: 24px 8px; }
 .events p { max-width: 590px; color: var(--soft); }
 .events details:not(.past) p { margin: -4px 0 26px calc(27% + 16px); }
-.past summary { color: var(--accent); }
+.past summary { color: var(--accent); font-size: 18px; }
 .past summary span { color: var(--soft); font-size: 15px; }
 .past article { padding: 8px 8px 24px; }
 .past h3 { font-size: 29px; font-weight: 550; margin-bottom: 6px; }
