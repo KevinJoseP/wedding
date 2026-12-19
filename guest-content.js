@@ -10,7 +10,7 @@ const guestContent = {
   // Photo keys and credits live in guide-photos.js.
   cafes: [
     {
-      name: 'Happy Cup', area: 'Panampilly Nagar', kind: 'Café', photo: 'happy-cup',
+      name: 'Happy Cup', area: 'Panampilly Nagar', kind: 'Café', photo: 'happy-cup', exteriorPhoto: 'happy-cup-exterior',
       about: 'Stop for coffee on Main Avenue after a walk through Panampilly Nagar. If you’re staying for lunch, split a pizza.',
       order: ['Temptation pizza', 'Kozhi creamy mirch tikka'],
       travel: 'Take the Metro to Kadavanthra, then an auto to Main Avenue.',
@@ -18,7 +18,7 @@ const guestContent = {
       placeId: 'ChIJ_a-dUydzCDsRdEd6660F2SE'
     },
     {
-      name: 'Caravan Ice Creams', area: 'Broadway, South End', kind: 'Ice cream parlour', photo: 'caravan',
+      name: 'Caravan Ice Creams', area: 'Broadway, South End', kind: 'Ice cream parlour', photo: 'caravan', exteriorPhoto: 'caravan-exterior',
       about: 'A sweet end to an evening on Marine Drive. Take two spoons and share a waffle topped with ice cream and fruit compote.',
       order: ['Waffle sundae', 'Caravan Special ice cream'],
       travel: 'Walk over from Marine Drive or take an auto to the CSI Shopping Complex at the south end of Broadway.',
@@ -28,14 +28,14 @@ const guestContent = {
   ],
   restaurants: [
     {
-      name: 'T&T', area: 'Kathrikadavu', kind: 'Arabian grills', photo: 'tt',
+      name: 'T&T', area: 'Kathrikadavu', kind: 'Arabian grills', photo: 'tt', exteriorPhoto: 'tt-exterior',
       about: 'Grab a wrap for the road or sit down together and share a slow-roasted chicken fresh off the spit.',
       order: ['Chicken shawarma', 'Grilled shawaya'],
       travel: 'Take an auto or cab to T&T Kaloor on Thammanam–Pullepady Road.',
       map: '9.9843611,76.3050277'
     },
     {
-      name: 'Arippa', area: 'MG Road, Pallimukku', kind: 'Kerala kitchen', photo: 'arippa',
+      name: 'Arippa', area: 'MG Road, Pallimukku', kind: 'Kerala kitchen', photo: 'arippa', exteriorPhoto: 'arippa-exterior',
       about: 'Tear a hot, flaky porotta into pieces to scoop up the roast. The lacy rice pancakes are especially good for soaking up a fish curry.',
       order: ['Porotta with beef roast', 'Palappam with fish mango curry'],
       travel: 'Take the Metro to Ernakulam South and an auto to the Pallimukku branch on MG Road.',
@@ -43,7 +43,7 @@ const guestContent = {
       placeId: 'ChIJIcE6jLUNCDsRTGRnAjUZSQM'
     },
     {
-      name: 'Mehrab Mandi', area: 'Padivattom, Edappally', kind: 'Yemeni', photo: 'mehrab',
+      name: 'Mehrab Mandi', area: 'Padivattom, Edappally', kind: 'Yemeni', photo: 'mehrab', exteriorPhoto: 'mehrab-exterior',
       about: 'Bring a few hungry friends for a platter of fragrant rice and tender meat. Order the slow-cooked ribs if you’re sharing.',
       order: ['Chicken mandi', 'Mutton haneeth rib'],
       travel: 'Take an auto or Uber to MKS Square on the NH 66 west service road.',
@@ -51,14 +51,14 @@ const guestContent = {
       placeId: 'ChIJSUv55LENCDsRN4AhAPIjq4M'
     },
     {
-      name: 'Dhe Puttu', area: 'Edappally', kind: 'Kerala specialities', photo: 'dhe-puttu',
+      name: 'Dhe Puttu', area: 'Edappally', kind: 'Kerala specialities', photo: 'dhe-puttu', exteriorPhoto: 'dhe-puttu-exterior',
       about: 'Puttu is steamed rice flour layered with coconut. The vegetarian thaali lets you taste it with black chickpea curry and several other sides.',
       order: ['Vegetarian puttu thaali with kadala curry', 'Puttu ice cream'],
       travel: 'From Edappally Metro, take an auto to the east service road of NH 66. The restaurant is upstairs.',
       map: '10.0207214,76.3107251'
     },
     {
-      name: 'Ponjikkara Cozinha', area: 'Chittoor Road, Shenoys', kind: 'Seafood', photo: 'ponjikkara',
+      name: 'Ponjikkara Cozinha', area: 'Chittoor Road, Shenoys', kind: 'Seafood', photo: 'ponjikkara', exteriorPhoto: 'ponjikkara-exterior',
       about: 'Ask what came in fresh for lunch. Look for karimeen pollichathu, a local pearl spot fish cooked with spices inside a banana leaf.',
       order: ['Karimeen pollichathu', 'Prawn roast'],
       travel: 'Take an auto to Chittoor Road near the Rajaji Road junction.',
@@ -66,7 +66,7 @@ const guestContent = {
       placeId: 'ChIJCdU249gNCDsRlAhqdd6_vCg'
     },
     {
-      name: 'Pai Dosa', area: 'AS Tower, Edappally', kind: 'Dosas', photo: 'pai-dosa',
+      name: 'Pai Dosa', area: 'AS Tower, Edappally', kind: 'Dosas', photo: 'pai-dosa', exteriorPhoto: 'pai-dosa-exterior',
       about: 'Stop by in the evening for a crisp dosa with ghee and spiced potatoes. If you like a little heat, try the egg dosa with podi, a spiced lentil powder.',
       order: ['Ghee masala dosa', 'Podi egg dosa'],
       travel: 'From Edappally Metro, take an auto to AS Tower near Al-Ameen Public School.',

@@ -17,12 +17,18 @@ const guidePhotos = {
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
   },
   "caravan": {
-    "alt": "A waffle sundae with ice cream and a drizzle of chocolate",
-    "author": "Nouhad Shaikh",
-    "title": "Classic Waffle Ice Cream Sundae - Home - Goa - IMG-20201027-152413.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Classic_Waffle_Ice_Cream_Sundae_-_Home_-_Goa_-_IMG-20201027-152413.jpg",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    "alt": "A strawberry and vanilla ice cream sundae with chocolate drizzle and a crisp wafer at Caravan Ice Creams",
+    "author": "Caravan Ice Creams on Zomato",
+    "title": "Caravan Ice Creams, Broadway — ice cream sundae",
+    "source": "https://www.zomato.com/kochi/caravan-ice-creams-marine-drive/photos",
+    "prefix": "Photo via "
+  },
+  "caravan-exterior": {
+    "alt": "The brick storefront and lit sign of Caravan Ice Cream Parlour at CSI Shopping Complex on Broadway",
+    "author": "Caravan Ice Creams on Zomato",
+    "title": "Caravan Ice Cream Parlour, Broadway — exterior",
+    "source": "https://www.zomato.com/kochi/caravan-ice-creams-marine-drive/photos",
+    "prefix": "Exterior view via "
   },
   "marine-drive": {
     "alt": "Boats resting by the shore at sunset on Marine Drive",
@@ -49,60 +55,102 @@ const guidePhotos = {
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "happy-cup": {
-    "alt": "A cappuccino with a leaf drawn in the milk foam",
-    "author": "Ravi Dwivedi",
-    "title": "Cappucino-bangalore-india.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Cappucino-bangalore-india.jpg",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    "alt": "A cappuccino with tulip latte art served at Happy Cup in Panampilly Nagar",
+    "author": "Happy Cup on Zomato",
+    "title": "Happy Cup, Panampilly Nagar — cappuccino",
+    "source": "https://www.zomato.com/kochi/happy-cup-panampilly-nagar/photos",
+    "prefix": "Photo via "
+  },
+  "happy-cup-exterior": {
+    "alt": "Illuminated exterior storefront of Happy Cup on Main Avenue in Panampilly Nagar",
+    "author": "Wanderlog",
+    "title": "Happy Cup Cafe, Panampilly Nagar — exterior",
+    "source": "https://wanderlog.com/place/details/3987907/happy-cup-cafe",
+    "prefix": "Exterior view via "
   },
   "tt": {
-    "alt": "A chicken shawarma wrap cut in two",
-    "author": "Andy Li",
-    "title": "Handmade Chicken Shawarma Wrap - Lavash.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Handmade_Chicken_Shawarma_Wrap_-_Lavash.jpg",
-    "license": "CC0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    "alt": "Slow-roasted Arabian grilled shawaya chicken on a black plate with a shawarma wrap at T&T",
+    "author": "T&T Hospitality",
+    "title": "T&T — grilled shawaya and shawarma",
+    "source": "https://tandthospitalityllp.com/",
+    "prefix": "Photo from "
+  },
+  "tt-exterior": {
+    "alt": "Evening exterior of T&T’s Kaloor branch on Thammanam–Pullepady Road with its illuminated sign",
+    "author": "T&T Hospitality",
+    "title": "T&T Kaloor — exterior",
+    "source": "https://tandthospitalityllp.com/",
+    "prefix": "Exterior view from "
   },
   "arippa": {
-    "alt": "Flaky Kerala porotta served with beef",
-    "author": "Victor Prince NJ",
-    "title": "Parotta Beef-a local restaurant-Kerala.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Parotta_Beef-a_local_restaurant-Kerala.jpg",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    "alt": "Three lacy white palappams served on a banana leaf with spiced Kerala curry at Arippa",
+    "author": "Arippa on Zomato",
+    "title": "Arippa, MG Road — palappam and curry",
+    "source": "https://www.zomato.com/kochi/arippa-restaurant-mg-road/photos",
+    "prefix": "Photo via "
+  },
+  "arippa-exterior": {
+    "alt": "The illuminated Malayalam Arippa signboard and outdoor tables at the Pallimukku branch on MG Road",
+    "author": "Wanderlog",
+    "title": "Arippa, Pallimukku — exterior",
+    "source": "https://wanderlog.com/place/details/1725970/arippa",
+    "prefix": "Exterior view via "
   },
   "mehrab": {
-    "alt": "Chicken mandi with spiced rice and accompaniments",
-    "author": "Maharana7573",
-    "title": "Chicken Mandi.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Chicken_Mandi.jpg",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    "alt": "Roasted Yemeni chicken mandi over fragrant spiced long-grain rice at Mehrab Mandi",
+    "author": "Mehrab Mandi on Zomato",
+    "title": "Mehrab Mandi, Edappally — chicken mandi",
+    "source": "https://www.zomato.com/kochi/mehrab-mandi-restaurant-edappally/photos",
+    "prefix": "Photo via "
+  },
+  "mehrab-exterior": {
+    "alt": "The portico entrance and golden Mehrab Mandi Yemeni Cuisine signboard at MKS Square in Padivattom",
+    "author": "Where-e",
+    "title": "Mehrab Mandi, MKS Square — exterior",
+    "source": "https://mehrab-mandi-yemeni-restaurant.wheree.com/",
+    "prefix": "Exterior view via "
   },
   "dhe-puttu": {
-    "alt": "Steamed puttu with black chickpea curry",
-    "author": "Nilanjan Sasmal",
-    "title": "Puttu and Kadala Curry.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Puttu_and_Kadala_Curry.jpg",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    "alt": "A puttu thaali on a banana leaf ringed by small bowls of curry as tea is poured at Dhe Puttu",
+    "author": "Dhe Puttu",
+    "title": "Dhe Puttu — puttu thaali",
+    "source": "https://dheputtu.com/",
+    "prefix": "Photo from "
+  },
+  "dhe-puttu-exterior": {
+    "alt": "Daytime storefront and entrance steps of Dhe Puttu along the NH 66 service road in Edappally",
+    "author": "Wanderlog",
+    "title": "Dhe Puttu, Edappally — exterior",
+    "source": "https://wanderlog.com/place/details/107857/dhe-puttu",
+    "prefix": "Exterior view via "
   },
   "ponjikkara": {
-    "alt": "Karimeen pollichathu in an open banana leaf",
-    "author": "Jiss Tom palelil",
-    "title": "Karimeen Ilayill Pollichathu.JPG",
-    "source": "https://commons.wikimedia.org/wiki/File:Karimeen_Ilayill_Pollichathu.JPG",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    "alt": "Spiced fried karimeen, coastal fish and prawn roast served on fresh banana leaves at Ponjikkara Cozinha",
+    "author": "Wanderlog",
+    "title": "Ponjikkara Cozinha — seafood spread",
+    "source": "https://wanderlog.com/place/details/9666012/ponjikkara-cozinha",
+    "prefix": "Photo via "
+  },
+  "ponjikkara-exterior": {
+    "alt": "The Chittoor Road exterior of Ponjikkara Cozinha with its fish-shaped signboard and tiled courtyard",
+    "author": "Ponjikkara Cozinha on Zomato",
+    "title": "Ponjikkara Cozinha, Chittoor Road — exterior",
+    "source": "https://www.zomato.com/kochi/ponjikkara-cozinha-1-mg-road/photos",
+    "prefix": "Exterior view via "
   },
   "pai-dosa": {
-    "alt": "A golden masala dosa with chutneys and sambar",
-    "author": "Afsarnayakkan",
-    "title": "Masala dosa (10915).jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Masala_dosa_(10915).jpg",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    "alt": "A crisp golden ghee masala dosa on a steel platter with sambar and two chutneys at Pai Dosa",
+    "author": "Pai Dosa on Zomato",
+    "title": "Pai Dosa, Edappally — ghee masala dosa",
+    "source": "https://www.zomato.com/kochi/pai-dosa-edappally/photos",
+    "prefix": "Photo via "
+  },
+  "pai-dosa-exterior": {
+    "alt": "The orange 36 Pai Dosa storefront and entrance at AS Tower in Edappally",
+    "author": "Wanderlog",
+    "title": "Pai Dosa, Edappally — exterior",
+    "source": "https://wanderlog.com/place/details/3680898/pai-dosa",
+    "prefix": "Exterior view via "
   },
   "kadamakudy": {
     "alt": "A row of coconut palms reflected in the Kadamakudy backwaters",

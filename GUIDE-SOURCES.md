@@ -10,14 +10,14 @@ The wedding is at [St. George’s Syro-Malabar Church, Puthenpally, Varappuzha](
 
 | Stop | Menu and branch references |
 | --- | --- |
-| Happy Cup, Panampilly Nagar | [Provoke Lifestyle’s picks](https://provokelifestyle.in/on-cloud-nine/), [Main Avenue café](https://skip.menu/at/1091-happy-cup-cafe) |
-| Caravan Ice Creams, Broadway | [Sundaes](https://www.caravanicecreams.com/), [Broadway address](https://www.caravanicecreams.com/location), [branch menu](https://www.zomato.com/kochi/caravan-marine-drive/order) |
+| Happy Cup, Panampilly Nagar | [Provoke Lifestyle’s picks](https://provokelifestyle.in/on-cloud-nine/), [Main Avenue café](https://skip.menu/at/1091-happy-cup-cafe), [Zomato photos](https://www.zomato.com/kochi/happy-cup-panampilly-nagar/photos), [Wanderlog pin](https://wanderlog.com/place/details/3987907/happy-cup-cafe) |
+| Caravan Ice Creams, Broadway | [Sundaes](https://www.caravanicecreams.com/), [Broadway address](https://www.caravanicecreams.com/location), [branch menu and photos](https://www.zomato.com/kochi/caravan-ice-creams-marine-drive/photos) |
 | T&T, Kathrikadavu | [T&T’s grills and Kaloor branch pin](https://tandthospitalityllp.com/) |
-| Arippa, MG Road | [MG Road menu](https://www.zomato.com/kochi/arippa-restaurant-mg-road/order), [Pallimukku branch](https://wanderlog.com/place/details/1725970/arippa) |
-| Mehrab Mandi, Padivattom | [Restaurant menu and MKS Square location](https://mehrabmandi.com/) |
-| Dhe Puttu, Edappally | [Official menu](https://dheputtu.com/menu), [Kochi location](https://dheputtu.com/outlets/kochi) |
-| Ponjikkara Cozinha, Shenoys | [Kerala Food Trails](https://keralafoodtrails.com/directory/ponjikkara-cozinha-kochi/), [Chittoor Road branch](https://wanderlog.com/place/details/9666012/ponjikkara-cozinha) |
-| Pai Dosa, Edappally | [Edappally menu and AS Tower address](https://www.swiggy.com/city/kochi/pai-brothers-36-varieties-of-dosa-nethaji-nagar-edapally-rest60647), [branch pin](https://wanderlog.com/place/details/3680898/pai-dosa) |
+| Arippa, MG Road | [MG Road menu and photos](https://www.zomato.com/kochi/arippa-restaurant-mg-road/photos), [Pallimukku branch](https://wanderlog.com/place/details/1725970/arippa) |
+| Mehrab Mandi, Padivattom | [Restaurant menu and MKS Square location](https://mehrabmandi.com/), [Edappally photos](https://www.zomato.com/kochi/mehrab-mandi-restaurant-edappally/photos), [MKS Square exterior](https://mehrab-mandi-yemeni-restaurant.wheree.com/) |
+| Dhe Puttu, Edappally | [Official menu](https://dheputtu.com/menu), [Kochi location](https://dheputtu.com/outlets/kochi), [Edappally branch](https://wanderlog.com/place/details/107857/dhe-puttu) |
+| Ponjikkara Cozinha, Shenoys | [Kerala Food Trails](https://keralafoodtrails.com/directory/ponjikkara-cozinha-kochi/), [Chittoor Road branch](https://wanderlog.com/place/details/9666012/ponjikkara-cozinha), [Zomato photos](https://www.zomato.com/kochi/ponjikkara-cozinha-1-mg-road/photos) |
+| Pai Dosa, Edappally | [Edappally menu and AS Tower address](https://www.swiggy.com/city/kochi/pai-brothers-36-varieties-of-dosa-nethaji-nagar-edapally-rest60647), [Zomato photos](https://www.zomato.com/kochi/pai-dosa-edappally/photos), [branch pin](https://wanderlog.com/place/details/3680898/pai-dosa) |
 
 ## Places and starting points
 
@@ -41,4 +41,4 @@ For current transport times use [Kochi Metro](https://kochimetro.org/) and [Koch
 
 ## Photography
 
-The photo viewer links the photographer’s name to the original image and displays the licence. [Photo credits](guide-photos.js) lists titles, photographers, source links and licences for all 21 images. The food photos illustrate the dishes and drinks. The sightseeing photos show the destinations. Files are resized and converted to WebP, with separate cropped thumbnails. Each image and its thumbnail retain the licence listed for that image.
+The photo viewer links each photo credit to its original source and displays the licence where applicable. [Photo credits](guide-photos.js) lists titles, sources and licences for all 29 images (8 restaurant food photos, 8 restaurant exterior views and 13 sightseeing photos). The food and exterior photos come from the restaurants’ official websites and Kochi branch listings; the sightseeing photos come from Wikimedia Commons and Pixabay and show the destinations. Files are resized and converted to WebP, with separate cropped thumbnails. Each licensed sightseeing image and its thumbnail retain the licence listed for that image.

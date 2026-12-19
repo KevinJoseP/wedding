@@ -39,6 +39,7 @@
 
   const accents = document.querySelectorAll(`
     .section h2, .venues article, .story-photo, .events, #countdown,
+    .alibi-note, .excuse,
     .cameo, .farewell blockquote, footer .signature, .guide section dl
   `);
   for (const element of accents) entrances.observe(element);

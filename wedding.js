@@ -59,8 +59,99 @@ document.querySelectorAll('.qr').forEach(button => {
     dialog.showModal();
   });
 });
+const nearbyPhotos = {
+  'edappally-metro': {
+    alt: 'A Kochi Metro train passing Edappally Metro Station above the flyover',
+    author: 'Shady59',
+    source: 'https://commons.wikimedia.org/wiki/File:Train_leaving_Edapally_Metro_station.jpg',
+    license: 'CC BY-SA 4.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0'
+  },
+  railway: {
+    alt: 'Exterior entrance of Aluva Railway Station in Kochi',
+    author: 'Ronyrajan95',
+    source: 'https://commons.wikimedia.org/wiki/File:Aluva_Railway_Station.jpg',
+    license: 'CC BY-SA 4.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0'
+  },
+  airport: {
+    alt: 'Traditional Kerala tiled-roof exterior of Terminal 1 at Cochin International Airport',
+    author: 'Ravi Dwivedi',
+    source: 'https://commons.wikimedia.org/wiki/File:Kochi_airport_terminal_1.jpg',
+    license: 'CC BY-SA 4.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0'
+  },
+  'bus-hub': {
+    alt: 'Curved steel-and-glass bus bays at Vyttila Mobility Hub in Kochi',
+    author: 'Augustus Binu',
+    source: 'https://commons.wikimedia.org/wiki/File:Vyttila_Hub_W.jpg',
+    license: 'CC BY-SA 3.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0'
+  },
+  aster: {
+    alt: 'Main entrance and building façade of Aster Medcity hospital in Cheranalloor, Kochi',
+    author: 'Tachs',
+    source: 'https://commons.wikimedia.org/wiki/File:Aster_Medcity_Hospital_Entrance.jpg',
+    license: 'CC BY-SA 4.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0'
+  },
+  amrita: {
+    alt: 'Kerala-style tiled entrance porch of Amrita Hospital (AIMS) in Edappally, Kochi',
+    author: 'Kiran Gopi',
+    source: 'https://commons.wikimedia.org/wiki/File:AIMS_Cochin.jpg',
+    license: 'CC BY-SA 3.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0'
+  },
+  innerspace: {
+    alt: 'Sunlit hot-desk workspace with laptop and coffee cup at InnerSpace Coworking in Edappally',
+    author: 'InnerSpace Coworking',
+    source: 'https://innerspace.work/location/changampuzha-park-edappally/'
+  },
+  cowired: {
+    alt: 'Open coworking desks and seating at Cowired in Palarivattom, Kochi',
+    author: 'Cowired',
+    source: 'https://www.cowired.in/'
+  }
+};
+
+const nearbyDialog = document.querySelector('#nearby-photo');
+if (nearbyDialog) {
+  const linkOf = (label, url) => {
+    const a = document.createElement('a');
+    a.textContent = label;
+    a.href = url;
+    a.target = '_blank';
+    a.rel = 'noopener';
+    return a;
+  };
+  document.querySelectorAll('[data-nearby]').forEach(button => {
+    button.addEventListener('click', () => {
+      const key = button.dataset.nearby;
+      const meta = nearbyPhotos[key];
+      const card = button.closest('.excuse');
+      if (!meta || !card) return;
+      nearbyDialog.querySelector('h3').textContent = card.querySelector('h3').textContent;
+      const img = nearbyDialog.querySelector('img');
+      img.alt = meta.alt;
+      img.src = 'assets/nearby/' + key + '.webp';
+      const caption = nearbyDialog.querySelector('figcaption');
+      if (meta.license) {
+        caption.replaceChildren(
+          'Photo by ', linkOf(meta.author, meta.source),
+          ' · ', linkOf(meta.license, meta.licenseUrl)
+        );
+      } else {
+        caption.replaceChildren('Photo via ', linkOf(meta.author, meta.source));
+      }
+      nearbyDialog.querySelector('.button').href = card.querySelector('.go').href;
+      nearbyDialog.showModal();
+    });
+  });
+}
+
 for (const modal of document.querySelectorAll('dialog')) {
   modal.addEventListener('click', event => {
+    if (event.target !== modal) return;
     const rect = modal.getBoundingClientRect();
     if (event.clientX < rect.left || event.clientX > rect.right ||
         event.clientY < rect.top || event.clientY > rect.bottom) modal.close();
