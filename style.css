@@ -264,9 +264,13 @@ nav a:is([aria-current], :focus-visible, :active)::after { transform: scaleX(1);
 }
 .names { align-self: end; }
 .hero-logo {
+  display: block;
   width: clamp(54px, 8.5svh, 86px);
+  aspect-ratio: 1;
   margin: 0 auto clamp(12px, 2svh, 22px);
-  filter: brightness(0) invert(49%) sepia(30%) saturate(1040%) hue-rotate(356deg) brightness(91%);
+  background: var(--title);
+  -webkit-mask: url("assets/logo-mark.png") center / contain no-repeat;
+  mask: url("assets/logo-mark.png") center / contain no-repeat;
 }
 .names .eyebrow { font-size: clamp(12px, .98vw, 16px); letter-spacing: .27em; }
 .names h1 {
@@ -417,7 +421,7 @@ nav a:is([aria-current], :focus-visible, :active)::after { transform: scaleX(1);
   mix-blend-mode: screen;
   opacity: .85;
 }
-[data-theme="dark"] .hero-logo { filter: sepia(1) saturate(1.65) brightness(.89); }
+[data-theme="dark"] .hero-logo { background: var(--gold-ink); }
 [data-theme="dark"] .portrait { background: var(--frame-gap); }
 [data-theme="dark"] .photo { filter: saturate(.87) sepia(.1) brightness(.88); }
 [data-theme="dark"] .roses { filter: brightness(.87) saturate(1.1); }
